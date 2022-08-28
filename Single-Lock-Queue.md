@@ -1,5 +1,7 @@
 Implementation [here](include/mtds/mutex_queue.hpp).
 
+## Overview
+
 It is a simple concurrent First-In-First-Out (FIFO) queue using one mutex. It is based on a singly linked list with the support of blocking pops (`try_pop`).
 
 The queue uses:
@@ -11,9 +13,8 @@ The queue uses:
 3. **Condition variable** is an event used for signaling between multiple threads. One or more threads can wait for a signal from another one.
     - It requires the *unique_lock* mutex wrapper, which allows using all the mutex methods
 
----
 
-*Useful links*:
+## Useful links
 
 https://en.cppreference.com/w/cpp/thread/lock_guard
 
