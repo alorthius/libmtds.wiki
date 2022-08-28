@@ -1,4 +1,4 @@
-### Welcome to the `libmtds` wiki!
+Welcome to the `libmtds` wiki!
 
 ## Table of content:
 1. [Single-lock queue](https://github.com/alorthius/libmtds/wiki/Single-Lock-Queue)
