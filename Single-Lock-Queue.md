@@ -11,9 +11,16 @@ The queue uses:
 3. **Condition variable** is an event used for signaling between multiple threads. One or more threads can wait for a signal from another one.
     - It requires the *unique_lock* mutex wrapper, which allows using all the mutex methods
 
-Useful links:
+---
+
+*Useful links*:
+
 https://en.cppreference.com/w/cpp/thread/lock_guard
+
 https://en.cppreference.com/w/cpp/thread/unique_lock
+
 https://en.cppreference.com/w/cpp/thread/condition_variable
+
 https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
+
 https://habr.com/ru/post/517918/
