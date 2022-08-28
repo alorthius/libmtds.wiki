@@ -2,7 +2,7 @@ Implementation [here](include/mtds/mutex_queue.hpp).
 
 ## Overview
 
-It is a simple concurrent First-In-First-Out (FIFO) queue using one mutex. It is based on a singly linked list with the support of blocking pops (`try_pop`).
+It is a simple concurrent First-In-First-Out (FIFO) queue using one mutex. It is based on a singly linked list with the support of blocking pops.
 
 The queue uses:
 1. **Atomic variable** to store the size of the queue. It wraps the counter to make it a thread-safe instance variable to be non-simultaneously used by different threads.
