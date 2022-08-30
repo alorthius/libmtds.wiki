@@ -15,27 +15,6 @@ Another technique that is often used in lock-free programming is **helping**. Af
 #### ABA problem
 Tagged pointers are used to deal with the ABA problem.
 
-## Back-off
-Back-off strategies are used in both enqueue and dequeue operations to increase queue performance.
-
-```
-template<typename U> void enqueue(U&& value) {
-    Backoff backoff;
-    while ( true ) { 
-    ... all the boring stuff ...
-    ... CAS unsuccessful, the loop continues ...
-    backoff(); 
-    }
-}
-```
-There are 2 strategies implemented as functors:
-
-1. *Yield back-off*
-There is a set lower bound for the number of unsuccessful CAS instructions. This back-off will be executed only if the number of unsuccessful CAS's reaches that bound and will not be executed otherwise. The yield strategy is to perform `std::this_thread::yield()`, which switches the execution onto other threads that modify the container structure and are the reasons for the unsuccessful CAS operations in the current thread.
-
-2. *Exponential back-off*
-After every unsuccessful CAS instruction, we perform a certain number of `nop` instructions, starting with a small initial value. With every unsuccessful CAS, that value increases exponentially on a given step until it reaches the upper bound.
-
 ## Related sources:
 https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf  
 https://habr.com/en/post/202190/  
