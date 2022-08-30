@@ -2,7 +2,8 @@ Welcome to the `libmtds` wiki!
 
 ## Table of content
 
-[**Intro to the lock-free algorithms**](https://github.com/alorthius/libmtds/wiki/Intro-to-Lock-Free)
+### Getting started:
+1. [Intro to the lock-free algorithms](https://github.com/alorthius/libmtds/wiki/Intro-to-Lock-Free)
 
 ### Containers:
 1. [Single-lock queue](https://github.com/alorthius/libmtds/wiki/Single-Lock-Queue)
