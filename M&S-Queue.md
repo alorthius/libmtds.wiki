@@ -25,17 +25,19 @@ Enumerator `std::memory_order` is used for setting the rules for memory access t
 
 
 ## Related sources:
+* *Intro to the lock-free programming*: https://habr.com/ru/company/wunderfund/blog/322094/
 * *Concurrent Queue Algorithms*: https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf  
 * *Safe Memory Reclamation* (tagged pointers, hazard pointers, etc.): https://habr.com/en/post/202190/  
 * *Lock-free queues*: https://habr.com/en/post/219201/ 
 * *Memory ordering*:
     * https://en.cppreference.com/w/cpp/atomic/memory_order 
     * https://habr.com/ru/post/197520/
+    * https://preshing.com/20120913/acquire-and-release-semantics/
 
 ### Other implementations:
 * *Libcdc*:  
     * Source code: https://github.com/khizmax/libcds  
     * Doc: http://libcds.sourceforge.net/doc/cds-api/index.html  
-    * Entry guide: https://habr.com/ru/post/196834/
+    * Intro guide: https://habr.com/ru/post/196834/
 * *Boost*:
     * Source code: https://www.boost.org/doc/libs/1_54_0/boost/lockfree/queue.hpp
