@@ -19,3 +19,6 @@ There is a set lower bound for the number of unsuccessful CAS instructions. This
 
 2. *Exponential back-off*
 After every unsuccessful CAS instruction, we perform a certain number of `nop` instructions, starting with a small initial value. With every unsuccessful CAS, that value increases exponentially on a given step until it reaches the upper bound.
+
+## Related sources:
+* *Libcdc* back-off implementation: https://github.com/khizmax/libcds/blob/master/cds/algo/backoff_strategy.h
