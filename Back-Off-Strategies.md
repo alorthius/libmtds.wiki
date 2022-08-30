@@ -1,3 +1,4 @@
+Implementation [here](https://github.com/alorthius/libmtds/blob/master/include/mtds/details/backoff.hpp)
 
 ## Overview
 Back-off strategies are used in both enqueue and dequeue operations to increase queue performance.
