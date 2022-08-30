@@ -1,3 +1,5 @@
+Implementation [here](https://github.com/alorthius/libmtds/blob/master/include/mtds/ms_queue.hpp)
+
 A Michael-Scott lock-free queue with support for blocking pops.
 Usable with any number of producers and consumers.
 
