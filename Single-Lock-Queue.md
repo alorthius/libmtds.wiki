@@ -15,9 +15,11 @@ The queue uses:
 
 
 ## Related sources
-* https://habr.com/ru/post/517918/
-* https://youtu.be/ZQFzMfHIxng
-* https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
-* https://en.cppreference.com/w/cpp/thread/lock_guard
-* https://en.cppreference.com/w/cpp/thread/unique_lock
-* https://en.cppreference.com/w/cpp/thread/condition_variable
+* *C++ memory model*: https://habr.com/ru/post/517918/
+* *Atomics*: https://youtu.be/ZQFzMfHIxng
+* *Condition variables*:
+    * https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
+    * https://en.cppreference.com/w/cpp/thread/condition_variable
+    * Spurious wakeups: http://blog.vladimirprus.com/2005/07/spurious-wakeups.html
+* *Lock guards*: https://en.cppreference.com/w/cpp/thread/lock_guard
+* *Unique lock*: https://en.cppreference.com/w/cpp/thread/unique_lock
