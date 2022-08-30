@@ -50,6 +50,22 @@ There is a set lower bound for the number of unsuccessful CAS instructions. This
 2. *Exponential back-off*
 After every unsuccessful CAS instruction, we perform a certain number of `nop` instructions, starting with a small initial value. With every unsuccessful CAS, that value increases exponentially on a given step until it reaches the upper bound.
 
+
 ## Related sources:
-* *Libcdc* back-off implementation: https://github.com/khizmax/libcds/blob/master/cds/algo/backoff_strategy.h
+* *Intro to the lock-free programming*: https://habr.com/ru/company/wunderfund/blog/322094/
+* *Safe Memory Reclamation* (tagged pointers, hazard pointers, etc.): https://habr.com/en/post/202190/  
+* *Memory ordering*:
+    * https://en.cppreference.com/w/cpp/atomic/memory_order 
+    * https://habr.com/ru/post/197520/
+    * https://preshing.com/20120913/acquire-and-release-semantics/
+    * https://habr.com/ru/post/328362/
 * *Back-off strategies*: https://habr.com/ru/post/216013/
+
+
+### Other implementations:
+* *Libcdc*:  
+    * Source code: https://github.com/khizmax/libcds  
+    * Doc: http://libcds.sourceforge.net/doc/cds-api/index.html  
+    * Intro guide: https://habr.com/ru/post/196834/
+* *Boost*:
+    * Source code: https://www.boost.org/doc/libs/1_60_0/doc/html/lockfree.html
