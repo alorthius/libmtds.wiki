@@ -18,3 +18,6 @@ The queue uses:
 * https://habr.com/ru/post/517918/
 * https://youtu.be/ZQFzMfHIxng
 * https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
+* https://en.cppreference.com/w/cpp/thread/lock_guard
+* https://en.cppreference.com/w/cpp/thread/unique_lock
+* https://en.cppreference.com/w/cpp/thread/condition_variable
