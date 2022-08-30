@@ -14,14 +14,9 @@ The queue uses:
     - It requires the *unique_lock* mutex wrapper, which allows using all the mutex methods
 
 
-## Useful links
-
-https://en.cppreference.com/w/cpp/thread/lock_guard
-
-https://en.cppreference.com/w/cpp/thread/unique_lock
-
-https://en.cppreference.com/w/cpp/thread/condition_variable
-
-https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
-
-https://habr.com/ru/post/517918/
+## Related sources
+* https://en.cppreference.com/w/cpp/thread/lock_guard
+* https://en.cppreference.com/w/cpp/thread/unique_lock
+* https://en.cppreference.com/w/cpp/thread/condition_variable
+* https://thispointer.com/c11-multithreading-part-7-condition-variables-explained/
+* https://habr.com/ru/post/517918/
