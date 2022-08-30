@@ -23,4 +23,4 @@ After every unsuccessful CAS instruction, we perform a certain number of `nop` i
 
 ## Related sources:
 * *Libcdc* back-off implementation: https://github.com/khizmax/libcds/blob/master/cds/algo/backoff_strategy.h
-* https://habr.com/ru/post/216013/
+* *Back-off strategies*: https://habr.com/ru/post/216013/
