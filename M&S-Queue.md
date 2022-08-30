@@ -16,9 +16,9 @@ Another technique that is often used in lock-free programming is **helping**. Af
 Tagged pointers are used to deal with the ABA problem.
 
 ## Related sources:
-https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf  
-https://habr.com/en/post/202190/  
-https://habr.com/en/post/219201/  
+* https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf  
+* https://habr.com/en/post/202190/  
+* https://habr.com/en/post/219201/  
 
 ### Other implementations:
 * *Libcdc*:  
