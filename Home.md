@@ -1,6 +1,6 @@
 Welcome to the `libmtds` wiki!
 
-### Table of content
+# Table of content
 
 ## Containers:
 1. [Single-lock queue](https://github.com/alorthius/libmtds/wiki/Single-Lock-Queue)
