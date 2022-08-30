@@ -18,4 +18,12 @@ Tagged pointers are used to deal with the ABA problem.
 ## Related sources:
 https://www.cs.rochester.edu/~scott/papers/1996_PODC_queues.pdf  
 https://habr.com/en/post/202190/  
-https://habr.com/en/post/219201/
+https://habr.com/en/post/219201/  
+
+### Other implementations:
+* *Libcdc*:  
+    * Source code: https://github.com/khizmax/libcds  
+    * Doc: http://libcds.sourceforge.net/doc/cds-api/index.html  
+    * Entry guide: https://habr.com/ru/post/196834/
+* *Boost*:
+    * Source code: https://www.boost.org/doc/libs/1_54_0/boost/lockfree/queue.hpp
