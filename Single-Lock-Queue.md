@@ -1,4 +1,4 @@
-Implementation [here](include/mtds/mutex_queue.hpp).
+Implementation [here](https://github.com/alorthius/libmtds/blob/master/include/mtds/mutex_queue.hpp).
 
 ## Overview
 
