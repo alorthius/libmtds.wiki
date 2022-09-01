@@ -1,1 +1,1 @@
-.
+Implementation [here](https://github.com/alorthius/libmtds/blob/master/include/mtds/two_mutex_queue.hpp)
