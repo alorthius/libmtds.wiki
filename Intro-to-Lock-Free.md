@@ -1,3 +1,10 @@
+## Atomics
+### Atomic types
+If one thread writes to an atomic object while another thread reads from it, the behavior is well-defined (see [memory model](https://en.cppreference.com/w/cpp/language/memory_model) for details on data races). In addition, accesses to atomic objects may establish inter-thread synchronization and order non-atomic memory accesses as specified by [std::memory_order](https://en.cppreference.com/w/cpp/atomic/memory_order).
+
+### Atomic operations
+These components are provided for fine-grained atomic operations allowing for lockless concurrent programming. Each atomic operation is indivisible with regards to any other atomic operation that involves the same object. Atomic objects are [free of data races](https://en.cppreference.com/w/cpp/language/memory_model#Threads_and_data_races).
+
 ## Compare-And-Swap
 *Compare-And-Swap (CAS)* is a basic read-modify-write (RMW) atomic operation. It means that it can't be divided - it is either done or not, and there is no intermediate execution state. It has the following pseudocode:
 ```
@@ -56,7 +63,9 @@ After every unsuccessful CAS instruction, we perform a certain number of `nop` i
 
 
 ## Related sources:
-* *Atomics*: https://youtu.be/ZQFzMfHIxng
+* *Atomics*:
+    * https://en.cppreference.com/w/cpp/atomic/atomic
+    * https://youtu.be/ZQFzMfHIxng
 * *Intro to the lock-free programming*: https://habr.com/ru/company/wunderfund/blog/322094/
 * *Safe Memory Reclamation* (tagged pointers, hazard pointers, etc.): https://habr.com/en/post/202190/  
 * *Memory ordering*:
@@ -67,7 +76,7 @@ After every unsuccessful CAS instruction, we perform a certain number of `nop` i
 * *Back-off strategies*: https://habr.com/ru/post/216013/
 
 
-### Other implementations:
+### Libraries:
 * *Libcdc*:  
     * Source code: https://github.com/khizmax/libcds  
     * Doc: http://libcds.sourceforge.net/doc/cds-api/index.html  
