@@ -26,7 +26,11 @@ Considering the fact that the maximal possible value of the tag is equal to (2^1
 
 
 ## Memory orders
-Enumerator `std::memory_order` is used for setting the rules for memory access to be ordered around atomic operations. For every read or write operation, it is required to choose strict enough and not too slow ordering.
+Enumerator `std::memory_order` is used for setting the rules for memory access to be ordered around atomic operations. Absent any constraints on a multi-core system, when multiple threads simultaneously read and write to several variables, one thread can observe the values change in an order different from the order another thread wrote them. Indeed, the apparent order of changes can even differ among multiple reader threads. Some similar effects can occur even on uniprocessor systems due to compiler transformations allowed by the memory model.
+
+The default behavior of all atomic operations in the library provides for sequentially consistent ordering (see discussion below). That default can hurt performance, but the library's atomic operations can be given an additional std::memory_order argument to specify the exact constraints, beyond atomicity, that the compiler and processor must enforce for that operation.
+
+For every read or write operation, it is required to choose such memory order that is strict enough, but it is preferable for it to be not too slow.
 
 
 ## Back-off
