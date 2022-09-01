@@ -21,7 +21,7 @@ Another technique that is often used in lock-free programming is *helping*. Afte
 ### Other implementations:
 * *Libcdc*:  
     * Source code: https://github.com/khizmax/libcds/blob/master/cds/intrusive/msqueue.h
-    * Doc: http://libcds.sourceforge.net/doc/cds-api/index.html  
+    * Doc: http://libcds.sourceforge.net/doc/cds-api/classcds_1_1container_1_1_m_s_queue.html
     * Intro guide: https://habr.com/ru/post/196834/
 * *Boost*:
     * Source code: https://www.boost.org/doc/libs/1_54_0/boost/lockfree/queue.hpp
