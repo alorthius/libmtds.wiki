@@ -1,7 +1,6 @@
-Benchmarks are written using the Google Benchmark library.
-
 ## MS Queue & Two-Lock Queue
-There are 3 tests:
+Benchmarks are written using the Google Benchmark library.
+There are 3 Fixture tests:
 1. Multiple Producer Multiple Consumer (*EnqueueDequeue*)
 2. Multiple Producer Single Consumer (*EnqueueDequeueOnce*)
 3. Single Producer Multiple Consumer (*EnqueueOnceDequeue*)
@@ -25,3 +24,7 @@ Also, MS Queue was tested with 2 different back-offs:
     * Installation: https://github.com/google/benchmark#installation
     * Use with CMake: https://github.com/google/benchmark#usage-with-cmake
     * User guide: https://github.com/google/benchmark/blob/main/docs/user_guide.md
+2. *Fixtures*:
+    * Doc: https://github.com/google/benchmark/blob/main/docs/user_guide.md#fixtures
+    * Test example: https://github.com/google/benchmark/blob/main/test/fixture_test.cc
+    * Templated test example: https://github.com/google/benchmark/blob/main/test/templated_fixture_test.cc
