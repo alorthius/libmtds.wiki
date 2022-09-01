@@ -37,7 +37,7 @@ Welcome to the `libmtds` wiki!
 
 ## Related sources:
 * *Lock-free queue and stack presentation*
-    * Link: https://docs.google.com/presentation/d/1fm7U9CsRRkOpguCzBExag8tiIhrLXymqdQDEl7lcF6o/edit?usp=sharing
+    * Link (available via ucu domain): https://docs.google.com/presentation/d/1fm7U9CsRRkOpguCzBExag8tiIhrLXymqdQDEl7lcF6o/edit?usp=sharing
     * There were 2 presentations. The following link by default displays the final presentation, yet the midterm one can be found in the version history (it is marked there as a MIDTERM_PRESENTATION)
 
 * All used materials and links are attached at the end of each page separately, depending on the topic
