@@ -23,4 +23,5 @@ Also, MS Queue was tested with 2 different back-offs:
 1. *Google Benchmarks*:
     * Source code: https://github.com/google/benchmark
     * Installation: https://github.com/google/benchmark#installation
+    * Use with CMake: https://github.com/google/benchmark#usage-with-cmake
     * User guide: https://github.com/google/benchmark/blob/main/docs/user_guide.md
