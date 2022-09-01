@@ -17,10 +17,10 @@ Welcome to the `libmtds` wiki!
 
 ## Extension ideas:
 ### Containers:
-* [x] Single-lock queue
-* [x] Two-lock queue
 * [ ] Lock-free ordered-list
 * [ ] Lock-free skip-list
+* [x] Single-lock queue
+* [x] Two-lock queue
 * [x] M&S queue
 * [ ] Bounded lock-free queue
 * [ ] Lock-free priority queue
