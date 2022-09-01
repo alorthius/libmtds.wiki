@@ -12,8 +12,8 @@ Implementation [here](https://github.com/alorthius/libmtds/blob/master/include/m
 
 ### Other implementations:
 * *Libcdc*:  
-    * Source code: https://github.com/khizmax/libcds  
-    * Doc: http://libcds.sourceforge.net/doc/cds-api/classcds_1_1container_1_1_m_s_queue.html
+    * Source code: https://github.com/khizmax/libcds/blob/master/cds/intrusive/treiber_stack.h
+    * Doc: http://libcds.sourceforge.net/doc/cds-api/classcds_1_1container_1_1_treiber_stack.html
     * Intro guide: https://habr.com/ru/post/196834/
 * *Boost*:
     * Source code: https://www.boost.org/doc/libs/1_54_0/boost/lockfree/stack.hpp
