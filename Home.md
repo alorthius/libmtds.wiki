@@ -35,6 +35,9 @@ Welcome to the `libmtds` wiki!
 * [ ] Pass the Buck
 * [ ] Epoch-based
 
+## Tests:
+* [ ] Better tests for the ABA problem
+
 ## Related sources:
 * *Lock-free queue and stack presentation*
     * Link (available via ucu domain): https://docs.google.com/presentation/d/1fm7U9CsRRkOpguCzBExag8tiIhrLXymqdQDEl7lcF6o/edit?usp=sharing
