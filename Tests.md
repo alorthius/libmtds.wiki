@@ -14,3 +14,10 @@ The above tests use `std::this_thread::sleep_for` for a random duration after ea
 
 ## Tagged pointer tests
 [`tagged_ptr_test.cpp`](https://github.com/alorthius/libmtds/blob/master/test/tagged_ptr_test.cpp) checks whether `TaggedPtr` constructor and `ptr` and `tag` getters work correctly. It is easy to shoot yourself in the foot with such bitwise operations ;)
+
+## Related sources:
+*GoogleTest*:
+    * Source code: https://github.com/google/googletest
+    * Generic build instructions: https://github.com/google/googletest/blob/main/googletest/README.md#generic-build-instructions
+    * Use with CMake: https://google.github.io/googletest/quickstart-cmake.html
+    * User guide: https://google.github.io/googletest/primer.html
